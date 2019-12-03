@@ -28,6 +28,7 @@ ids(tweetsDF).show(2, false)
 |1201505319282565121|
 +-------------------+
 only showing top 2 rows
+```
 
 ### Python DF
 
@@ -53,6 +54,7 @@ userInfo(tweetsDF).show(2, false)
 |2552            |73             |218          |2548066344         |null    |ひーこ☆禿げても愛せ|heeko_gr_029|15830         |false   |
 +----------------+---------------+-------------+-------------------+--------+-------------------+------------+--------------+--------+
 only showing top 2 rows
+```
 
 ### Python DF
 
@@ -78,6 +80,7 @@ text(tweetsDF).show(2, false)
 |今日すげぇな！#安元江口と夜あそび|
 +---------------------------------+
 only showing top 2 rows
+```
 
 ### Python DF
 
@@ -103,6 +106,7 @@ times(tweetsDF).show(2, false)
 |Mon Dec 02 14:16:05 +0000 2019|
 +------------------------------+
 only showing top 2 rows
+```
 
 ### Python DF
 
