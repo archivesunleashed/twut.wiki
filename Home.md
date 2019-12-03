@@ -2,11 +2,11 @@
 
 ## How do I...
 
-- [Extract tweet ids](#extract-tweet-ids)
-- [Extract user information](#extract-user-information)
-- [Extract tweet text](#extract-tweet-text)
-- [Extract tweet times](#extract-tweet-times)
-- [Work with DataFrame Results](#work-with-dataframe-results)
+- [Extract tweet ids](wiki#extract-tweet-ids)
+- [Extract user information](wiki#extract-user-information)
+- [Extract tweet text](wiki#extract-tweet-text)
+- [Extract tweet times](wiki#extract-tweet-times)
+- [Work with DataFrame Results](wiki#work-with-dataframe-results)
 
 ## Extract Tweet IDs
 
